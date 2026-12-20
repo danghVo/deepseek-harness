@@ -14,6 +14,10 @@ DeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL B
 
 Review the [safety notice](SAFETY.md) before running the project.
 
+## Optional integrations
+
+Install Agency roles and Superpowers or connect a local Paperclip frontend reviewer with the [Studio setup command](integrations/studio/README.md).
+
 ## Run
 
 ### Run from `npm`
