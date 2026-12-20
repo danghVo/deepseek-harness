@@ -55,7 +55,7 @@ def main():
         if "MISSING_CREDENTIAL" in result.stderr:
             api("PATCH", path, {
                 "status": "blocked",
-                "unblockDescriptor": {"owner": "board", "action":
+                "unblockDescriptor": {"owner": {"agentId": agent_id}, "action":
                     "Save the provider API key in DeepSeek Harness Models, then move this issue to Todo."},
             })
         print(result.stderr, file=sys.stderr)

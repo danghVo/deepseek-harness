@@ -50,7 +50,7 @@ class StudioTests(unittest.TestCase):
     def test_missing_key_blocks_assignment(self):
         payload = self.run_review(1, "", "MISSING_CREDENTIAL")
         self.assertEqual(payload["status"], "blocked")
-        self.assertEqual(payload["unblockDescriptor"]["owner"], "board")
+        self.assertEqual(payload["unblockDescriptor"]["owner"], {"agentId": "agent"})
 
 
 if __name__ == "__main__":
