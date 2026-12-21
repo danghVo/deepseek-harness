@@ -174,7 +174,7 @@ exports[`sidebar shell snapshots > renders Windows caption controls in expanded 
                 <span
                   class="localBuildTitle"
                 >
-                  DSH Local Build
+                  Deepseek CUSTOMIZE
                 </span>
                 <span
                   class="buildVersion"
@@ -479,7 +479,7 @@ exports[`sidebar shell snapshots > renders the expanded column (wordmark, capsul
                 <span
                   class="localBuildTitle"
                 >
-                  DSH Local Build
+                  Deepseek CUSTOMIZE
                 </span>
                 <span
                   class="buildVersion"
